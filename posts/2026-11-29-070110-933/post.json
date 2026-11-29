@@ -1,0 +1,40 @@
+{
+  "caption": "AI plans often look great but miss practical constraints like deadlines and budgets. This carousel offers a five-prompt workflow to turn ideas into executable steps. Save it for your next project and compare how your AI plan handles constraints. What constraint would most change your plan? #AIforBusiness #Productivity #DecisionMaking #Entrepreneur",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI plans miss real constraints",
+      "body": "Planning with AI often ignores deadlines, budgets, and risk. Here are five prompts to craft an executable, practical plan."
+    },
+    {
+      "number": 2,
+      "title": "1. Diagnose constraints",
+      "body": "Task: turn rough idea into milestones with owners and durations. Placeholder: [milestones]. Output: JSON with id, title, owner, duration, dependency."
+    },
+    {
+      "number": 3,
+      "title": "2. Improve structure",
+      "body": "Task: rank milestones by impact and effort; output: top 5 with priority, success metric, and owners."
+    },
+    {
+      "number": 4,
+      "title": "3. Apply to calendar",
+      "body": "Task: map milestones to calendar weeks, assign dates, and draft schedule. Placeholder: [weeks]. Output: CSV schedule."
+    },
+    {
+      "number": 5,
+      "title": "4. Check feasibility",
+      "body": "Task: test deadlines and budget; list top 2 risks and required resources. Placeholder: [resources]. Output: feasibility note."
+    },
+    {
+      "number": 6,
+      "title": "5. Refine workflow",
+      "body": "Task: produce a reusable prompt template and weekly checklists to update the plan. Placeholder: [template]. Output: a prompt with steps."
+    },
+    {
+      "number": 7,
+      "title": "Takeaway",
+      "body": "Final takeaway: use this five-prompt chain as a repeatable planning workflow; executable plans beat generic outputs."
+    }
+  ]
+}
