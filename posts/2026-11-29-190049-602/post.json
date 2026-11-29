@@ -1,0 +1,40 @@
+{
+  "caption": "People decide on ideas with gut feel alone. Here's a five-prompt workflow to quantify impact, risk, and feasibility. Save this for your next pitch, then follow @naelbuildingbig for more practical AI prompts. Question: what idea are you evaluating today? #AI #Productivity #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Idea evaluation by gut feel",
+      "body": "Relying on gut alone hurts decisions; use five prompts to evaluate ideas rigorously."
+    },
+    {
+      "number": 2,
+      "title": "1. Define criteria",
+      "body": "Prompt: List top 5 criteria for [IDEA]. Output as: Criterion; Description; Score 1–5."
+    },
+    {
+      "number": 3,
+      "title": "2. Quantify impact",
+      "body": "Prompt: For each criterion, assign impact score 1–5; include one-sentence justification."
+    },
+    {
+      "number": 4,
+      "title": "3. Assess risk/feasibility",
+      "body": "Prompt: List top 3 risks and feasibility blockers; propose mitigations."
+    },
+    {
+      "number": 5,
+      "title": "4. Compare options",
+      "body": "Prompt: Generate 2–3 alternative ideas; score by criteria; present pros/cons."
+    },
+    {
+      "number": 6,
+      "title": "5. Finalize workflow",
+      "body": "Prompt: Produce a reusable 1-page decision workflow: trigger, steps, owners, and review cadence."
+    },
+    {
+      "number": 7,
+      "title": "Takeaway",
+      "body": "Use a repeatable checklist to decide faster; save this and follow @naelbuildingbig for more practical prompts."
+    }
+  ]
+}
