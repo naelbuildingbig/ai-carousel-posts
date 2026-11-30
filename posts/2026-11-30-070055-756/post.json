@@ -1,0 +1,40 @@
+{
+  "caption": "Planning chaos costs time and momentum. These five prompts turn AI into a planning partner. Use a repeatable workflow you can run weekly. Which step would you automate first? #AIforProductivity #BusinessPlanning #AIinWork",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Stop chaotic planning now",
+      "body": "A chaotic backlog wastes hours. Five prompts to diagnose, rank, and execute with AI."
+    },
+    {
+      "number": 2,
+      "title": "1. Diagnose backlog",
+      "body": "Prompt: Analyze backlog [PROJECT_DESCRIPTION] and items [BACKLOG_ITEMS]. Output: JSON with id, title, currentRank, recommendedRank, risks."
+    },
+    {
+      "number": 3,
+      "title": "2. Re-rank priorities",
+      "body": "Prompt: Given [CURRENT_PLAN], propose revised priorities using impact-effort, output a list with newPriority."
+    },
+    {
+      "number": 4,
+      "title": "3. Create sprint plan",
+      "body": "Prompt: From [REVISED_BACKLOG], draft a 1-week sprint with goals, owners, and time slots. Output: a compact table."
+    },
+    {
+      "number": 5,
+      "title": "4. Check plan feasibility",
+      "body": "Prompt: simulate a week with [SPRINT_PLAN], identify conflicts, propose adjustments, and give go/no-go criteria."
+    },
+    {
+      "number": 6,
+      "title": "5. Build reusable workflow",
+      "body": "Prompt: turn the five prompts into a repeatable AI-assisted planning workflow; output a checklist template."
+    },
+    {
+      "number": 7,
+      "title": "Takeaway",
+      "body": "Adopt a five-step AI plan: diagnose, prioritize, plan, check, refine; predictable weeks with fewer surprises."
+    }
+  ]
+}
