@@ -1,0 +1,40 @@
+{
+  "caption": "Turn planning friction into a repeatable AI workflow. Five prompts guide you from backlog to daily execution. Which task will you prioritise first today? #AIforBusiness #Productivity #Entrepreneurs #NAELBuildingBig",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Stop guessing urgent tasks",
+      "body": "Your planning misses impact. Five AI prompts to turn chaos into a clear, actionable plan."
+    },
+    {
+      "number": 2,
+      "title": "1. Diagnose priorities",
+      "body": "Prompt: List all active tasks from {backlog}. Output: prioritized backlog by impact and effort (P1 highest)."
+    },
+    {
+      "number": 3,
+      "title": "2. Improve clarity",
+      "body": "Prompt: For {top_items}, rewrite scope into concrete milestones and a one-week deadline."
+    },
+    {
+      "number": 4,
+      "title": "3. Apply plan",
+      "body": "Prompt: Build a one-week sprint plan mapping milestones to days."
+    },
+    {
+      "number": 5,
+      "title": "4. Check feasibility",
+      "body": "Prompt: For each day, estimate capacity from {capacity}. Output revised daily plan."
+    },
+    {
+      "number": 6,
+      "title": "5. Refine workflow",
+      "body": "Prompt: Post-execution, compare actuals to plan; propose fixes and guardrails for next cycle."
+    },
+    {
+      "number": 7,
+      "title": "Takeaway",
+      "body": "Closing"
+    }
+  ]
+}
