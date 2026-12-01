@@ -1,0 +1,40 @@
+{
+  "caption": "AI planning can amplify your time, but vague goals still waste it. These five prompts turn AI plans into real priorities you can act on. Use this weekly workflow to stay on track. Which task has you spinning this week? #AIforWork #Productivity #Founders",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Reality: vague AI plans",
+      "body": "Problem: vague AI plans create busywork. Promise: five prompts to turn plans into real priorities."
+    },
+    {
+      "number": 2,
+      "title": "1. Diagnose priorities",
+      "body": "Given tasks: [TASK LIST], rank top 3 priorities with rationale using impact and effort. Output: bullet list."
+    },
+    {
+      "number": 3,
+      "title": "2. Align goals",
+      "body": "From the top 3 priorities, map to a business goal [GOAL], assign owner, estimate time; Output: table."
+    },
+    {
+      "number": 4,
+      "title": "3. Schedule plan",
+      "body": "Convert priorities into a 1-week plan; assign fixed blocks and buffer; Output: daily blocks."
+    },
+    {
+      "number": 5,
+      "title": "4. Check feasibility",
+      "body": "Draft feasibility check: compare plan to capacity; flag overcommitments; propose 1-2 trade-offs; Output: report."
+    },
+    {
+      "number": 6,
+      "title": "5. Refine weekly",
+      "body": "Review with stakeholders; incorporate feedback; output: revised plan."
+    },
+    {
+      "number": 7,
+      "title": "Takeaway",
+      "body": "Start with the top priorities, validate capacity, and refine with feedback. Save this workflow for every planning week."
+    }
+  ]
+}
