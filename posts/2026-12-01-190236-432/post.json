@@ -1,0 +1,40 @@
+{
+  "caption": "AI planning works only with constraints. This carousel converts fuzzy plans into prioritized, actionable weeks. Save this for your next planning session. What constraint will you add first? #AIplanning #productivity #priorities",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI plan is busywork",
+      "body": "Your AI planning outputs keep busywork, not priorities. You need constraints and deadlines. Here are five prompts to fix that."
+    },
+    {
+      "number": 2,
+      "title": "1. Diagnose priorities",
+      "body": "Analyze the current AI plan for <<DESCRIPTION>> and output a bullet list of top three missing constraints (deadlines, impact, owners)."
+    },
+    {
+      "number": 3,
+      "title": "2. Prioritise impact",
+      "body": "Rank tasks by impact and urgency; produce a 5-item ranked list for the week, with owners and estimated effort."
+    },
+    {
+      "number": 4,
+      "title": "3. Schedule realistically",
+      "body": "Generate a daily calendar with fixed blocks and buffer, based on <<TIME_AVAIL>>; output a 7-day plan."
+    },
+    {
+      "number": 5,
+      "title": "4. Build guardrails",
+      "body": "Attach success criterion and exit condition for each item; output a checklist."
+    },
+    {
+      "number": 6,
+      "title": "5. Run a quick check",
+      "body": "Simulate a week; flag conflicts and missed dependencies; output a revised plan."
+    },
+    {
+      "number": 7,
+      "title": "Takeaway",
+      "body": "Smart planning with AI comes from constraints, not wishlists. Use these prompts to keep weeks focused and deadlines intact."
+    }
+  ]
+}
