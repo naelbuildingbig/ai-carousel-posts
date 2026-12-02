@@ -1,0 +1,40 @@
+{
+  "caption": "AI drafts can feel right but hide errors. This carousel shows five prompts to audit AI-generated work before you publish. Save it for trustworthy automation. Which prompt will you try first? #AI #Productivity #Founders #Entrepreneurs",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI checks miss flaws",
+      "body": "AI drafts can look right but be wrong. Use five prompts to audit accuracy, sources, bias, logic, and consistency."
+    },
+    {
+      "number": 2,
+      "title": "1. Diagnose gaps",
+      "body": "Task: Read [DRAFT]. List top 3 factual/logical gaps and unsupported claims. Output: bullet list with gap, claim, suggested check."
+    },
+    {
+      "number": 3,
+      "title": "2. Improve accuracy",
+      "body": "Task: Replace weak claims with verified data. Include citations placeholder. Output: rewritten sentences with citations in parentheses."
+    },
+    {
+      "number": 4,
+      "title": "3. Check logic",
+      "body": "Task: Trace argument flow and flag contradictions. Output: list of contradictions with brief evidence and a fix suggestion."
+    },
+    {
+      "number": 5,
+      "title": "4. Validate tone",
+      "body": "Task: Ensure specificity and practical steps; adjust vague verbs. Output: revised sentences with concrete numbers or steps."
+    },
+    {
+      "number": 6,
+      "title": "5. Final check",
+      "body": "Task: Generate a 6-point final audit checklist for the user to run before publishing."
+    },
+    {
+      "number": 7,
+      "title": "Takeaway",
+      "body": "Final takeaway: A rigorous audit makes AI work trustworthy. Save this workflow, apply now, and follow @naelbuildingbig."
+    }
+  ]
+}
