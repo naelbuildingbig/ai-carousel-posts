@@ -1,0 +1,40 @@
+{
+  "caption": "Most ideas fail on weak evidence, not execution. This carousel gives five AI prompts to evaluate ideas with clarity. Replace gut with a structured decision process and save for future bets. Which idea are you evaluating today? #AIforBusiness #DecisionMaking #Productivity #Entrepreneurship",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Weak evaluation? Use better checks",
+      "body": "Too many rely on gut alone. This carousel fixes evaluating ideas with five practical AI prompts."
+    },
+    {
+      "number": 2,
+      "title": "1. Diagnosis: Viability",
+      "body": "Task: Rate viability 0-10 across five criteria. Output: Score and brief justification per criterion. Placeholder: [Idea summary]"
+    },
+    {
+      "number": 3,
+      "title": "2. Improve: Uncover risks",
+      "body": "Task: Identify top 5 risks with likelihood, impact, and mitigations. Output: bullet lines per risk. Placeholder: [Idea summary]"
+    },
+    {
+      "number": 4,
+      "title": "3. Apply: Decision path",
+      "body": "Task: Convert findings into a step-by-step decision path and recommended action. Output: numbered steps plus final action. Placeholder: [Idea summary]"
+    },
+    {
+      "number": 5,
+      "title": "4. Check: Logic and data",
+      "body": "Task: Audit outputs for logical gaps and missing data. Output: a 6-question checklist and confidence rating. Placeholder: [Idea summary]"
+    },
+    {
+      "number": 6,
+      "title": "5. Refine: Action-ready memo",
+      "body": "Task: Produce a one-page memo with decision, risks, next steps, and deadline. Output: final memo text. Placeholder: [Idea summary]"
+    },
+    {
+      "number": 7,
+      "title": "Takeaway",
+      "body": "Clear criteria, explicit risks, and a documented decision path reduce bias. Save this to compare future ideas quickly."
+    }
+  ]
+}
