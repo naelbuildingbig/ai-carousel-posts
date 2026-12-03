@@ -1,0 +1,40 @@
+{
+  "caption": "AI planning often looks neat but misses deadlines and capacity. These five prompts turn rough ideas into a workable week. Which constraint is hardest for your team? #AIplanning #Productivity #Entrepreneur #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI plan misses deadlines",
+      "body": "Your AI plans often miss priorities and timing. This carousel gives five prompts to plan, prioritize, validate, and refine."
+    },
+    {
+      "number": 2,
+      "title": "1. Diagnose priorities",
+      "body": "Task: rank tasks by impact and urgency. Placeholder: {tasks_json}. Output: JSON list with id, priority, suggested day, brief reason."
+    },
+    {
+      "number": 3,
+      "title": "2. Improve sequencing",
+      "body": "Task: reorder tasks to minimize context-switching. Placeholder: {task_list}. Output: reordered list with dependency notes and days."
+    },
+    {
+      "number": 4,
+      "title": "3. Apply constraints",
+      "body": "Task: add constraints (hard deadlines, max daily tasks). Placeholder: {week_boundaries}. Output: updated plan with daily caps and deadline flags."
+    },
+    {
+      "number": 5,
+      "title": "4. Check feasibility",
+      "body": "Task: sanity-check hours; flag overload. Placeholder: {available_hours_per_day}. Output: feasible days and overload flags."
+    },
+    {
+      "number": 6,
+      "title": "5. Refine workflow",
+      "body": "Task: convert plan to repeatable workflow; export as template. Placeholder: {template_name}. Output: template with steps and owners."
+    },
+    {
+      "number": 7,
+      "title": "Takeaway",
+      "body": "Think of AI as a constraint-aware planning assistant that turns ideas into a workable weekly schedule."
+    }
+  ]
+}
