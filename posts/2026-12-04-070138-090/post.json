@@ -1,0 +1,40 @@
+{
+  "caption": "Most ideas fail not because of the idea, but because we evaluate with a single gut check. This carousel maps five prompts to diagnose, improve, apply, check, and refine your decisions with AI. Replace the placeholder with your idea and run the prompts. Which prompt will you start with for your next decision? #AIforBusiness #DecisionMaking #Productivity #Entrepreneurship",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Weak gut-check vs structured eval",
+      "body": "You're using a gut feeling to judge ideas. This post offers five prompts to compare weak checks with structured evaluation."
+    },
+    {
+      "number": 2,
+      "title": "1. Diagnose criteria",
+      "body": "Prompt 1: Define 5 decision criteria and thresholds for the idea; output as a numbered list. Idea: [PASTE IDEA HERE]."
+    },
+    {
+      "number": 3,
+      "title": "2. Identify biases",
+      "body": "Prompt 2: Identify 3 major biases or assumptions and 2 mitigation steps."
+    },
+    {
+      "number": 4,
+      "title": "3. Build model",
+      "body": "Prompt 3: Create a simple financial model: revenue, costs, payback, NPV [placeholder: 5–10%], with base/best/worst."
+    },
+    {
+      "number": 5,
+      "title": "4. Check risks",
+      "body": "Prompt 4: Run a risk/uncertainty assessment; output top 5 risks with mitigation ideas."
+    },
+    {
+      "number": 6,
+      "title": "5. Create log",
+      "body": "Prompt 5: Produce a decision log with criteria, data sources, decisions, date; reusable checklist."
+    },
+    {
+      "number": 7,
+      "title": "Takeaway",
+      "body": "Structured prompts turn a vague idea into a defensible decision with data; save for reuse and follow @naelbuildingbig for more."
+    }
+  ]
+}
