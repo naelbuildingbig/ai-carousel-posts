@@ -1,0 +1,40 @@
+{
+  "caption": "AI can help organize research, but a polished summary is not proof. Keep original sources beside the claims and verify important details yourself. Which is harder: checking sources or applying findings? #AIatWork #BusinessResearch #PracticalAI",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI Research Can Mislead",
+      "body": "Use these five prompts to separate sourced market evidence from confident guesses before making a business decision."
+    },
+    {
+      "number": 2,
+      "title": "1. Spot Unsupported Claims",
+      "body": "Review this AI market summary: [paste]. Label each claim fact, inference, or unsupported; return a table with claim and reason."
+    },
+    {
+      "number": 3,
+      "title": "2. Find Evidence",
+      "body": "For these claims: [paste], list evidence to verify each and suggest search terms; do not invent sources. Return a table."
+    },
+    {
+      "number": 4,
+      "title": "3. Check Source Quality",
+      "body": "Assess these sources [links/text] for publisher, date, method, and conflicts. Mark missing details; return a credibility checklist, not a verdict."
+    },
+    {
+      "number": 5,
+      "title": "4. Apply Evidence",
+      "body": "Given verified evidence [paste] and my decision [describe], summarize implications, assumptions, and unknowns in three sections."
+    },
+    {
+      "number": 6,
+      "title": "5. Keep Claims Honest",
+      "body": "Draft a decision note from [verified evidence]. Include supported findings, unresolved questions, and one next check; omit unsupported claims."
+    },
+    {
+      "number": 7,
+      "title": "Decide On Evidence",
+      "body": "Save this to audit AI research before acting. Follow @naelbuildingbig for practical prompts that improve everyday decisions."
+    }
+  ]
+}
