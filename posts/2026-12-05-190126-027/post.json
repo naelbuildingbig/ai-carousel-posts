@@ -1,0 +1,40 @@
+{
+  "caption": "AI can sort tasks, but it needs your real deadlines and constraints to make a useful plan. What most often overloads your week: too many tasks, unclear priorities, or interruptions? #AIatWork #Productivity #Planning",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI Plan Is Overloaded",
+      "body": "If AI labels everything urgent, use these five prompts to build a week that fits your actual time."
+    },
+    {
+      "number": 2,
+      "title": "1. Find the real priorities",
+      "body": "From [tasks], rank work by deadline and consequence. Return the three highest-impact tasks with one reason each."
+    },
+    {
+      "number": 3,
+      "title": "2. Cut low-value work",
+      "body": "Review [tasks]. Label each do, defer, delegate, or delete; give one brief reason and flag assumptions."
+    },
+    {
+      "number": 4,
+      "title": "3. Order the work",
+      "body": "Sequence [priority tasks] by deadlines and dependencies. Return an ordered list, estimated time, and assumptions to verify."
+    },
+    {
+      "number": 5,
+      "title": "4. Fit your real week",
+      "body": "Build a weekly plan from [available hours] and [tasks]. Include breaks, buffers, and a daily stop point; flag any overload."
+    },
+    {
+      "number": 6,
+      "title": "5. Catch the conflicts",
+      "body": "Audit [weekly plan] against [fixed commitments]. List conflicts, remaining buffer, and the first task to move if time slips."
+    },
+    {
+      "number": 7,
+      "title": "A plan needs a limit",
+      "body": "Save these prompts to turn a crowded task list into a week with trade-offs. Follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
