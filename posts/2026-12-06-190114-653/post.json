@@ -1,0 +1,40 @@
+{
+  "caption": "A useful follow-up depends on context, not clever wording. Replace placeholders with details you can verify, and keep the final edit yours. Which part takes you longest: finding the angle, writing, or checking? #AIatWork #BusinessWriting #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your follow-ups sound generic",
+      "body": "If AI follow-ups feel copy-pasted, use these five prompts to make them specific, useful, and still yours."
+    },
+    {
+      "number": 2,
+      "title": "1. Spot generic gaps",
+      "body": "Review [email]. Name 3 generic phrases and the missing details needed to make it relevant. Return a two-column table."
+    },
+    {
+      "number": 3,
+      "title": "2. Add useful context",
+      "body": "Rewrite [email] for [recipient] about [topic]. Keep core request, add one relevant detail from [context], and stay under 90 words."
+    },
+    {
+      "number": 4,
+      "title": "3. Clarify the ask",
+      "body": "Turn [draft] into one clear ask for [recipient]. Include [deadline] if relevant; return the email and two subject lines."
+    },
+    {
+      "number": 5,
+      "title": "4. Verify every claim",
+      "body": "Check [email] against [facts]. Flag unsupported claims, assumptions, and unclear dates; return exact phrases to verify, without rewriting."
+    },
+    {
+      "number": 6,
+      "title": "5. Final recipient check",
+      "body": "Read [email] as [recipient]. Rate relevance, clarity, and tone 1–5; suggest one edit for the lowest score. Don't add facts."
+    },
+    {
+      "number": 7,
+      "title": "Specific beats polished",
+      "body": "Save these prompts for your next follow-up; follow @naelbuildingbig for practical AI workflows that keep your judgement in the loop."
+    }
+  ]
+}
