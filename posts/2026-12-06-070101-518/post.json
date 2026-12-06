@@ -1,0 +1,40 @@
+{
+  "caption": "A source list is not proof: check whether the evidence actually supports the claim. Keep the original question beside your notes so context does not drift. Which claim would you verify first? #PracticalAI #AIBusiness #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Polished answers can be wrong",
+      "body": "When AI researches a business question, confidence is not evidence. Use these five prompts to check claims before acting."
+    },
+    {
+      "number": 2,
+      "title": "1. Surface the claims",
+      "body": "Analyze this answer: [paste]. List each factual claim in a table and mark which claims need verification."
+    },
+    {
+      "number": 3,
+      "title": "2. Find supporting evidence",
+      "body": "For these claims: [paste], suggest authoritative source types and search queries. Do not invent citations; label unknowns."
+    },
+    {
+      "number": 4,
+      "title": "3. Check source fit",
+      "body": "Assess this source against claim [paste]: identify author, date, evidence, and limits. Return a four-row table; flag missing details."
+    },
+    {
+      "number": 5,
+      "title": "4. Compare the evidence",
+      "body": "Compare [claim] with [source A] and [source B]. Table each source's support, contradiction, and unanswered questions."
+    },
+    {
+      "number": 6,
+      "title": "5. Make a safe call",
+      "body": "Using [claim] and evidence notes [paste], classify it as supported, uncertain, or contradicted. Explain briefly; name what to verify next."
+    },
+    {
+      "number": 7,
+      "title": "Trust the trail, not tone",
+      "body": "Save this five-step check for your next AI-assisted research task. Follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
