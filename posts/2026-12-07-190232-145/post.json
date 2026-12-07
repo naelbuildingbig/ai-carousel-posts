@@ -1,0 +1,40 @@
+{
+  "caption": "AI can help organize research, but it can also make unsupported claims sound settled. Which claim would you verify first in your next business decision? #PracticalAI #DecisionMaking #SmallBusiness",
+  "slides": [
+    {
+      "number": 1,
+      "title": "A polished answer can mislead",
+      "body": "Before using AI market research, run these five prompts to separate useful evidence from confident-sounding guesses."
+    },
+    {
+      "number": 2,
+      "title": "1. Find weak claims",
+      "body": "Review this AI market summary: [paste]. List each factual claim, its evidence, and what cannot be verified from the text."
+    },
+    {
+      "number": 3,
+      "title": "2. Check source needs",
+      "body": "For these claims: [paste], identify what source would verify each. Do not invent citations; mark unsupported claims unverified in a table."
+    },
+    {
+      "number": 4,
+      "title": "3. Compare claims",
+      "body": "Compare these two market claims: [A] [B]. Show where they agree, conflict, or use different definitions in a three-row table."
+    },
+    {
+      "number": 5,
+      "title": "4. Test decision impact",
+      "body": "Given this decision: [decision] and research: [paste], list which claims could change the choice. Rank by impact; flag missing evidence."
+    },
+    {
+      "number": 6,
+      "title": "5. Build a check plan",
+      "body": "For the three highest-impact claims: [paste], give one independent check for each and a pass/fail rule. Keep it actionable."
+    },
+    {
+      "number": 7,
+      "title": "Verify before you decide",
+      "body": "Save this for your next AI-assisted research task. Follow @naelbuildingbig for practical prompts that improve everyday decisions."
+    }
+  ]
+}
