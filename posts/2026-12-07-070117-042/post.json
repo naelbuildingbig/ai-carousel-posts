@@ -1,0 +1,40 @@
+{
+  "caption": "AI can improve a draft, but it cannot know the relationship, context, or outcome you have in mind. Which email do you write most often: a follow-up, introduction, or update? #AIatWork #WritingTips #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI emails sound generic",
+      "body": "When every draft feels interchangeable, use these five prompts to make your email fit its reader and goal."
+    },
+    {
+      "number": 2,
+      "title": "1. Spot the weak lines",
+      "body": "Review [draft] for vague wording, missing context, and an unclear ask. Return three specific issues, ranked by impact."
+    },
+    {
+      "number": 3,
+      "title": "2. Tailor it to them",
+      "body": "Rewrite [draft] for [person] who needs [context]. Keep my meaning, use plain language, and stay under [limit] words."
+    },
+    {
+      "number": 4,
+      "title": "3. Make the ask clear",
+      "body": "From [draft], write three subject lines and one clear next-step request. Keep each subject under six words."
+    },
+    {
+      "number": 5,
+      "title": "4. Catch risky claims",
+      "body": "Check [draft] against [source]. Flag unsupported claims and abrupt wording; quote each issue without rewriting."
+    },
+    {
+      "number": 6,
+      "title": "5. Polish without flattening",
+      "body": "Polish [draft] for clarity and warmth. Preserve facts and the ask; cut filler. Return only the final draft."
+    },
+    {
+      "number": 7,
+      "title": "Context beats clever wording",
+      "body": "Save this workflow for your next email; follow @naelbuildingbig for practical AI prompts that keep your judgement in charge."
+    }
+  ]
+}
