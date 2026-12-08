@@ -1,0 +1,40 @@
+{
+  "caption": "A smooth sentence can still miss the point if it lacks audience, context, or a clear ask. Which email do you write most often: follow-up, intro, or update? #AIatWork #Writing #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI emails sound generic",
+      "body": "Fix bland drafts with five prompts to match your voice, fit the situation, and check the email before sending."
+    },
+    {
+      "number": 2,
+      "title": "1. Find the bland spots",
+      "body": "Review [draft]. Name 3 generic phrases and state its real purpose in one sentence. Do not rewrite it."
+    },
+    {
+      "number": 3,
+      "title": "2. Match your voice",
+      "body": "Rewrite [draft] using [voice sample]. Keep all facts, remove filler, and stay under [word limit]."
+    },
+    {
+      "number": 4,
+      "title": "3. Fit the reader",
+      "body": "Adapt [draft] for [recipient] and [goal]. Return one email under [word limit], with a specific subject and clear ask."
+    },
+    {
+      "number": 5,
+      "title": "4. Catch unsupported claims",
+      "body": "Compare [email] with [verified facts]. Mark unsupported claims CHECK and list what needs confirmation."
+    },
+    {
+      "number": 6,
+      "title": "5. Make the final pass",
+      "body": "Apply [feedback] to [email]. Preserve verified facts and meaning; return a send-ready version and one sentence on changes."
+    },
+    {
+      "number": 7,
+      "title": "Specific beats polished",
+      "body": "Save this five-step email workflow for your next draft. Follow @naelbuildingbig for practical AI that keeps your judgement involved."
+    }
+  ]
+}
