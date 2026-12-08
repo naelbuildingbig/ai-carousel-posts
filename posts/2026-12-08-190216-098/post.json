@@ -1,0 +1,40 @@
+{
+  "caption": "AI can polish an email without making it more useful; the missing ingredient is often context. Which email do you rewrite most: sales, follow-up, or internal? #AIatWork #EmailWriting #PracticalAI",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI emails sound generic",
+      "body": "Use these five prompts to turn bland drafts into specific emails that still sound like you."
+    },
+    {
+      "number": 2,
+      "title": "1. Spot the bland bits",
+      "body": "Review this email: [draft]. Quote 3 generic lines and explain what context each needs. Do not rewrite it."
+    },
+    {
+      "number": 3,
+      "title": "2. Add useful detail",
+      "body": "Ask me 3 questions to find the audience, goal, and relevant specifics. Wait for my answers before editing: [draft]."
+    },
+    {
+      "number": 4,
+      "title": "3. Rewrite for readers",
+      "body": "Rewrite [draft] using these answers: [details]. Keep the ask clear, use plain language, and stay under 120 words."
+    },
+    {
+      "number": 5,
+      "title": "4. Check before sending",
+      "body": "Audit [draft] for unsupported claims, missing details, and unclear asks. Return a 3-row table: issue, risk, suggested fix."
+    },
+    {
+      "number": 6,
+      "title": "5. Match your voice",
+      "body": "Compare [draft] with this voice sample: [sample]. Flag mismatches, then revise only those lines; keep facts and intent unchanged."
+    },
+    {
+      "number": 7,
+      "title": "Specific beats polished",
+      "body": "Save this five-step email workflow for your next AI draft, and follow @naelbuildingbig for practical AI you can use."
+    }
+  ]
+}
