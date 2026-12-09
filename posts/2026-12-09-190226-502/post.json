@@ -1,0 +1,40 @@
+{
+  "caption": "A useful email prompt starts with context, not a request to “make this better.” Which kind of work email do you most want AI to help with? #AIatWork #Writing #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI emails sound generic",
+      "body": "If every draft could go to anyone, use five prompts to make work emails specific, useful, and yours."
+    },
+    {
+      "number": 2,
+      "title": "1. Find missing details",
+      "body": "Review [draft] for [recipient/context]. List three missing details that would make it relevant; return questions only."
+    },
+    {
+      "number": 3,
+      "title": "2. Make it specific",
+      "body": "Rewrite [draft] using [key details]. Keep my meaning, use plain language, and stay under [word limit]. Return one email."
+    },
+    {
+      "number": 4,
+      "title": "3. Match the reader",
+      "body": "Adapt [draft] for [recipient] and [goal]. Keep the ask explicit; return a subject line and email under [word limit]."
+    },
+    {
+      "number": 5,
+      "title": "4. Check every claim",
+      "body": "Check [draft] against [source/notes]. Mark unsupported claims and factual gaps; return a table with claim, evidence, and action."
+    },
+    {
+      "number": 6,
+      "title": "5. Make a final pass",
+      "body": "Review [draft] against [goal] and [voice sample]. Flag vague lines, then return a revised email and a 3-item checklist."
+    },
+    {
+      "number": 7,
+      "title": "Specific beats polished",
+      "body": "Save this sequence for your next email; follow @naelbuildingbig for practical AI workflows that keep your judgement involved."
+    }
+  ]
+}
