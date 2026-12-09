@@ -1,0 +1,40 @@
+{
+  "caption": "A useful follow-up does not need more persuasion; it needs a clear reason to reply and one manageable next step. Which part do you find hardest: the ask, the tone, or the timing? #AIatWork #EmailWriting #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your follow-up is too vague",
+      "body": "When a follow-up buries the ask, the next step is unclear. Use these five prompts to make replying easier."
+    },
+    {
+      "number": 2,
+      "title": "1. Find the real gap",
+      "body": "Review this follow-up: [draft]. Identify its ask, missing context, and likely reader question. Return three concise fixes."
+    },
+    {
+      "number": 3,
+      "title": "2. Choose one clear ask",
+      "body": "Given [recipient] and [goal], choose one specific, low-friction ask. Return the ask and one sentence of necessary context."
+    },
+    {
+      "number": 4,
+      "title": "3. Draft the email",
+      "body": "Write a follow-up using [context] and [ask]. Keep it under 90 words, warm, direct, and focused on one next step."
+    },
+    {
+      "number": 5,
+      "title": "4. Catch risky details",
+      "body": "Check this draft: [email]. Flag unsupported claims, unclear dates, and pressure tactics. Return only issues and safer replacements."
+    },
+    {
+      "number": 6,
+      "title": "5. Polish and send",
+      "body": "Revise [email] for one clear ask, accurate details, and an easy reply. Return subject and final email; preserve my facts."
+    },
+    {
+      "number": 7,
+      "title": "Make replying easy",
+      "body": "Save these prompts for your next follow-up. Follow @naelbuildingbig for practical AI workflows that keep your judgement in the loop."
+    }
+  ]
+}
