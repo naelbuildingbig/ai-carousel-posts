@@ -1,0 +1,40 @@
+{
+  "caption": "AI can help you move faster, but its confidence is not evidence. Keep the source-checking step attached to the decision. What do you verify first: numbers, dates, or sources? #PracticalAI #AItips #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Polished answers can be wrong",
+      "body": "AI research can sound certain without support. Use these five prompts to check claims before they reach a decision."
+    },
+    {
+      "number": 2,
+      "title": "1. Extract factual claims",
+      "body": "Extract factual claims from this answer: [paste answer]. Return a table with claim, evidence needed, and risk if wrong."
+    },
+    {
+      "number": 3,
+      "title": "2. Find source gaps",
+      "body": "Given [claim], specify search terms and source type needed to verify it. Do not invent citations. Return a checklist."
+    },
+    {
+      "number": 4,
+      "title": "3. Compare evidence",
+      "body": "Compare [claim] with [source excerpts]. Mark supported, contradicted, or not established; quote the relevant passage for each."
+    },
+    {
+      "number": 5,
+      "title": "4. Spot hidden risks",
+      "body": "Review [answer] for outdated facts, missing context, and assumptions. Return each issue with why it matters and what to verify."
+    },
+    {
+      "number": 6,
+      "title": "5. Final decision check",
+      "body": "Before using [answer] for [decision], list unverified claims, the next check, and a one-sentence conclusion. Do not guess."
+    },
+    {
+      "number": 7,
+      "title": "Trust needs a check",
+      "body": "Save this workflow for your next AI-assisted decision. Follow @naelbuildingbig for practical ways to use AI with care."
+    }
+  ]
+}
