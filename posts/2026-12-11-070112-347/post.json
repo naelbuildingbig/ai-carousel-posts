@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organize competitor research, but it can also blur facts with inference. A quick source check makes the comparison more useful. Which competitor decision are you researching right now? #PracticalAI #AIBusiness #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI competitor research can mislead",
+      "body": "Before using AI competitor research to shape strategy, use these five prompts to expose gaps and verify claims."
+    },
+    {
+      "number": 2,
+      "title": "1. Surface claims",
+      "body": "Extract factual claims from [summary]. Label each fact, inference, or opinion; flag claims needing primary sources. Return a table."
+    },
+    {
+      "number": 3,
+      "title": "2. Find evidence",
+      "body": "For [claims], suggest a primary source type and search query for each. Return a table; never invent URLs."
+    },
+    {
+      "number": 4,
+      "title": "3. Compare offers",
+      "body": "Using [verified claims], compare [competitor] with [my offer]. Return a table of evidence-backed differences; mark unknowns."
+    },
+    {
+      "number": 5,
+      "title": "4. Stress-test logic",
+      "body": "Review [comparison]. Separate evidence from interpretation, flag weak inferences, and list questions that could change the conclusion."
+    },
+    {
+      "number": 6,
+      "title": "5. Build the brief",
+      "body": "Turn [checked notes] into a decision brief: confirmed facts, unknowns, source URLs, and implications. Use only supplied evidence."
+    },
+    {
+      "number": 7,
+      "title": "Trust evidence, not polish",
+      "body": "Save this workflow before your next competitor review; follow @naelbuildingbig for practical AI prompts that improve decisions."
+    }
+  ]
+}
