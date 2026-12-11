@@ -1,0 +1,40 @@
+{
+  "caption": "AI can help you move faster through research, but a fluent explanation is not proof. Keep the claim, source, and verification step together so you can revisit the reasoning. Which kind of claim do you check most often? #PracticalAI #AIatWork #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI can sound certain",
+      "body": "A confident answer can still miss the evidence. Use these five prompts to check AI research before acting."
+    },
+    {
+      "number": 2,
+      "title": "1. Spot weak claims",
+      "body": "Audit this answer: [paste answer]. List factual claims; label each supported, unsupported, or unclear, and name the missing evidence."
+    },
+    {
+      "number": 3,
+      "title": "2. Find a source",
+      "body": "For [claim], suggest a source type and exact detail to verify. If you cannot identify a reliable source, say so."
+    },
+    {
+      "number": 4,
+      "title": "3. Compare evidence",
+      "body": "Compare this claim with these sources: [paste claim and excerpts]. Quote supporting details and flag conflicts; don't use outside facts."
+    },
+    {
+      "number": 5,
+      "title": "4. Test the support",
+      "body": "Check whether [source excerpt] supports [claim]. Answer yes, partly, or no; cite the exact wording and explain any gap."
+    },
+    {
+      "number": 6,
+      "title": "5. Choose a next check",
+      "body": "Before I rely on [finding], list the one remaining uncertainty, a practical verification step, and what would change the conclusion."
+    },
+    {
+      "number": 7,
+      "title": "Trust the trail, not tone",
+      "body": "Save these prompts for your next research check, and follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
