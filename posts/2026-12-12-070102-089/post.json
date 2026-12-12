@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organize your thinking, but it cannot create customer evidence. Use these prompts to decide what to test before investing more time. Which assumption would you test first? #AIatWork #Entrepreneurship #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI keeps praising your idea",
+      "body": "Asking “Is this good?” invites vague approval. Use these five prompts to test a business idea against evidence."
+    },
+    {
+      "number": 2,
+      "title": "1. Find weak assumptions",
+      "body": "Assess [idea] for [customer]. List 3 assumptions it depends on, rank by risk, and name evidence to test each."
+    },
+    {
+      "number": 3,
+      "title": "2. Find urgent problems",
+      "body": "For [idea], name 3 likely customer groups and the costly problem each faces. Rank them by urgency using stated assumptions."
+    },
+    {
+      "number": 4,
+      "title": "3. Design a demand test",
+      "body": "Design a one-week test for [idea] with [budget]. Specify one action, success threshold, and what result would disprove demand."
+    },
+    {
+      "number": 5,
+      "title": "4. Check your evidence",
+      "body": "Review [findings]. Separate observed facts from assumptions, flag gaps, and list claims to verify using primary sources."
+    },
+    {
+      "number": 6,
+      "title": "5. Choose your next move",
+      "body": "Given [idea], [evidence], [constraints], compare proceed, revise, or stop in a table. Show uncertainty and the next decision trigger."
+    },
+    {
+      "number": 7,
+      "title": "Test before you commit",
+      "body": "Save this before your next idea review; follow @naelbuildingbig for practical AI prompts that sharpen work decisions."
+    }
+  ]
+}
