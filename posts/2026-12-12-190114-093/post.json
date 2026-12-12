@@ -1,0 +1,40 @@
+{
+  "caption": "AI can help draft research, but it can blur claims, evidence, and interpretation. Start with source text you can inspect, not a citation the model merely names. Which check do you skip most often? #AIatWork #Research #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI certainty isn't proof",
+      "body": "AI can sound certain while misreading evidence. Use these five prompts to check research before you rely on it."
+    },
+    {
+      "number": 2,
+      "title": "1. Split claims",
+      "body": "From this AI answer: [paste], list each factual claim separately. Mark each as fact, estimate, or opinion in a table."
+    },
+    {
+      "number": 3,
+      "title": "2. Spot evidence gaps",
+      "body": "For these claims: [paste], name the evidence needed to verify each. Return a table; do not invent sources."
+    },
+    {
+      "number": 4,
+      "title": "3. Test source support",
+      "body": "Compare each claim: [paste] with source text: [paste]. Label supported, partly supported, or unsupported; quote the matching passage."
+    },
+    {
+      "number": 5,
+      "title": "4. Compare conflicts",
+      "body": "Compare these source excerpts: [paste]. List conflicting details, publication dates, and scope; don't resolve conflicts without evidence."
+    },
+    {
+      "number": 6,
+      "title": "5. Make a safe call",
+      "body": "Using these checked claims: [paste], sort into use, qualify, or omit. Give one reason and a final check for each."
+    },
+    {
+      "number": 7,
+      "title": "Check before you cite",
+      "body": "Save this workflow for your next AI-assisted report, and follow @naelbuildingbig for practical ways to use AI with better judgement."
+    }
+  ]
+}
