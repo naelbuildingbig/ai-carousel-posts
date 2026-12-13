@@ -1,0 +1,40 @@
+{
+  "caption": "AI is useful for a first draft, but a smooth tone can hide unsupported details or a vague ask. Which email do you write most often: client, team, or sales? #PracticalAI #EmailWriting #AITips",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Polished emails can still fail",
+      "body": "AI can make an email sound confident while missing facts or the point. Use these five prompts before you send."
+    },
+    {
+      "number": 2,
+      "title": "1. Catch unsupported claims",
+      "body": "Compare this email with my notes. List unsupported factual claims and quote each one: Email [paste]; notes [paste]."
+    },
+    {
+      "number": 3,
+      "title": "2. Clarify the request",
+      "body": "Rewrite this email so its request is clear in the first two sentences. Keep verified facts; use under 100 words: [paste]."
+    },
+    {
+      "number": 4,
+      "title": "3. Match the reader",
+      "body": "Adapt this email for [recipient] and a [tone]. Keep the request and facts unchanged; return one draft under 100 words: [paste]."
+    },
+    {
+      "number": 5,
+      "title": "4. Find missing context",
+      "body": "Review this email for missing context or likely questions. List up to three issues, quoting the line and explaining why: [paste]."
+    },
+    {
+      "number": 6,
+      "title": "5. Make a safe final draft",
+      "body": "Apply only these approved edits: [edits]. Preserve verified facts, flag unresolved details, and return the final email: [draft]."
+    },
+    {
+      "number": 7,
+      "title": "Check before send",
+      "body": "Save this five-step check for your next AI-written email, and follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
