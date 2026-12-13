@@ -1,0 +1,40 @@
+{
+  "caption": "AI research is a starting point, not evidence. These prompts help separate claims from support before you reuse an answer. Which check do you usually skip? #AItips #Research #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Polished answers can be wrong",
+      "body": "Before using AI research in a decision, use these five prompts to check claims and sources."
+    },
+    {
+      "number": 2,
+      "title": "1. Extract the claims",
+      "body": "Review this answer: [paste]. List factual claims in a table and label each fact, opinion, or prediction."
+    },
+    {
+      "number": 3,
+      "title": "2. Define needed evidence",
+      "body": "For each claim [paste], name the evidence needed to verify it. Return a claim/evidence table; do not invent sources."
+    },
+    {
+      "number": 4,
+      "title": "3. Compare the evidence",
+      "body": "Compare claim [paste] with these source excerpts [paste]. Quote supporting or conflicting evidence; flag anything they don't establish."
+    },
+    {
+      "number": 5,
+      "title": "4. Rate source quality",
+      "body": "Rate these sources [paste] for expertise, date, and relevance. Return a table with one reason per rating."
+    },
+    {
+      "number": 6,
+      "title": "5. Audit the final answer",
+      "body": "Audit draft [paste] against sources [paste]. Return a revised answer with matched citations; list any unsupported claims separately."
+    },
+    {
+      "number": 7,
+      "title": "Check before you trust",
+      "body": "Save this checklist for your next AI-assisted decision, and follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
