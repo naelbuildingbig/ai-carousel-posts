@@ -1,0 +1,40 @@
+{
+  "caption": "AI can make an email grammatically clean while stripping out the details that make it yours. Add real context before asking for polish, and verify every factual claim. Which email do you rewrite most often? #PracticalAI #EmailWriting #AIatWork",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI emails sound generic",
+      "body": "If AI email drafts feel like templates, use five prompts to add context, match your voice, and clarify the ask."
+    },
+    {
+      "number": 2,
+      "title": "1. Spot generic wording",
+      "body": "Review this email: [draft]. Flag 3 generic phrases and explain what context each needs. Do not rewrite it."
+    },
+    {
+      "number": 3,
+      "title": "2. Add real details",
+      "body": "Rewrite this email using only these details: [facts]. Replace vague claims with specifics; mark missing details [NEEDED]. [draft]"
+    },
+    {
+      "number": 4,
+      "title": "3. Match the reader",
+      "body": "Adapt this email for [recipient] and [relationship]. Keep my tone [tone], use plain language, and preserve every factual claim: [draft]"
+    },
+    {
+      "number": 5,
+      "title": "4. Clarify the ask",
+      "body": "Rewrite the request in this email as one clear next step with a polite deadline. Add no facts: [draft]"
+    },
+    {
+      "number": 6,
+      "title": "5. Check before sending",
+      "body": "Check this draft for generic wording, unsupported details, and a vague ask. Return a revised email, then list flagged claims: [draft]"
+    },
+    {
+      "number": 7,
+      "title": "Specific beats polished",
+      "body": "Save these prompts for your next email rewrite. Follow @naelbuildingbig for practical AI workflows that keep your judgement in the loop."
+    }
+  ]
+}
