@@ -1,0 +1,40 @@
+{
+  "caption": "AI can help narrow a search, but source checks still matter. Paste source excerpts if your tool cannot access links, and keep unresolved claims visible. Which claim would you verify first? #PracticalAI #AItips #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "A polished answer can mislead",
+      "body": "Before acting on AI research, use these five prompts to check its claims and sources."
+    },
+    {
+      "number": 2,
+      "title": "1. Find claims to check",
+      "body": "Audit this answer: [paste]. List each factual claim in a table and flag which claims need verification."
+    },
+    {
+      "number": 3,
+      "title": "2. Define useful evidence",
+      "body": "For each claim in [paste], name evidence that could verify it and suitable source types. Do not invent citations."
+    },
+    {
+      "number": 4,
+      "title": "3. Test source support",
+      "body": "Assess these excerpts [paste] against these claims [paste]. Mark each supported, contradicted, or unverified; quote evidence."
+    },
+    {
+      "number": 5,
+      "title": "4. Catch conflicts",
+      "body": "Compare claims [paste] with excerpts [paste]. Flag conflicts, possibly outdated dates, and missing context in a table."
+    },
+    {
+      "number": 6,
+      "title": "5. Rewrite with care",
+      "body": "Rewrite this answer [paste] using only claims supported by [sources]. Mark unresolved points UNVERIFIED and list next checks."
+    },
+    {
+      "number": 7,
+      "title": "Check before you act",
+      "body": "Save this checklist for your next AI-assisted decision. Follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
