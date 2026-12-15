@@ -1,0 +1,40 @@
+{
+  "caption": "AI can improve wording, but it cannot guess the context you leave out. Start with the reader and the action you need, then check the draft before sending. Which kind of work email takes you longest to write? #PracticalAI #EmailWriting #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your emails sound generic",
+      "body": "If AI makes work emails bland, use these five prompts to make them clear, specific, and easy to answer."
+    },
+    {
+      "number": 2,
+      "title": "1. Find the real ask",
+      "body": "Analyze this email: [paste]. List its audience, intended action, and one missing detail in three bullets."
+    },
+    {
+      "number": 3,
+      "title": "2. Rewrite for clarity",
+      "body": "Rewrite this email: [paste]. Keep its meaning, lead with the ask, use plain language, and stay under 100 words."
+    },
+    {
+      "number": 4,
+      "title": "3. Add useful context",
+      "body": "Write to [recipient] about [topic], including [detail] and [deadline]. Return a subject line and email under 90 words."
+    },
+    {
+      "number": 5,
+      "title": "4. Catch weak spots",
+      "body": "Check this email: [draft]. Flag vague asks, unsupported claims, and unclear dates. Return only the issue and a suggested fix."
+    },
+    {
+      "number": 6,
+      "title": "5. Test the reader",
+      "body": "As [recipient], read this email: [draft]. State the requested action, deadline, and one likely question. Do not rewrite it."
+    },
+    {
+      "number": 7,
+      "title": "Clear beats polished",
+      "body": "Save these prompts for your next important email, and follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
