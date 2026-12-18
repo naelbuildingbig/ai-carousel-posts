@@ -1,0 +1,40 @@
+{
+  "caption": "A useful follow-up reflects what was actually agreed, not just what sounds polished. Keep the call notes beside the draft and check every commitment before sending. Which part takes you longest: recap, wording, or next steps? #AIatWork #Sales #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your follow-up sounds generic",
+      "body": "Turn client-call notes into a clear follow-up without inventing promises. Use these five prompts to draft, check, and refine it."
+    },
+    {
+      "number": 2,
+      "title": "1. Find the real need",
+      "body": "From [call notes], extract the client's need, concern, and agreed next step. Return 3 labeled lines; use stated facts only."
+    },
+    {
+      "number": 3,
+      "title": "2. Answer the concern",
+      "body": "Using [need] and [concern], write a one-sentence value summary that answers the concern without adding claims. Give 2 options."
+    },
+    {
+      "number": 4,
+      "title": "3. Draft the email",
+      "body": "Draft a client follow-up from [notes] with a subject, 3 short paragraphs, and one clear next step. Do not add promises."
+    },
+    {
+      "number": 5,
+      "title": "4. Catch false promises",
+      "body": "Compare [draft] with [call notes]. Flag every unsupported claim, changed commitment, or missing next step; quote the exact wording."
+    },
+    {
+      "number": 6,
+      "title": "5. Make it sendable",
+      "body": "Revise [draft] using [audit]. Keep the client's wording where useful, cut filler, and end with one specific, low-friction action."
+    },
+    {
+      "number": 7,
+      "title": "Clear beats polished",
+      "body": "Save these prompts for your next client call; follow @naelbuildingbig for practical AI workflows that protect your judgement."
+    }
+  ]
+}
