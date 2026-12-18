@@ -1,6 +1,7 @@
 {
   "post_id": "2026-12-18-070044-860",
-  "status": "delivery_started",
+  "status": "needs_review",
   "started_at": "2026-12-18T03:01:28.642Z",
-  "source_commit": "75836796357eab340ed304573b749a7b7973c9d9"
+  "source_commit": "75836796357eab340ed304573b749a7b7973c9d9",
+  "message": "Publishing result unconfirmed. Check Make history and Instagram before retrying."
 }
