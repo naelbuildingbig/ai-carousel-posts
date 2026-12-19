@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organize research, but confidence is not evidence; check what supports a claim before using it. Which check do you skip most: claims, sources, or context? #PracticalAI #DecisionMaking #AIAtWork",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Polished answers can be wrong",
+      "body": "Using AI research in a decision? These five prompts help check claims before you act."
+    },
+    {
+      "number": 2,
+      "title": "1. Find weak claims",
+      "body": "Review this AI summary: [paste]. Put factual claims, assumptions, and opinions in separate table columns; flag uncertain claims."
+    },
+    {
+      "number": 3,
+      "title": "2. Map the evidence",
+      "body": "For these claims: [paste], make a table of evidence needed, best source type, and verification step. Do not invent sources."
+    },
+    {
+      "number": 4,
+      "title": "3. Compare source quality",
+      "body": "Assess these excerpts: [paste]. Compare date, authority, and direct evidence in a table; flag missing context."
+    },
+    {
+      "number": 5,
+      "title": "4. Challenge the conclusion",
+      "body": "Given claims and evidence: [paste], find contradictions or alternative explanations. Return issue, why it matters, and what to verify."
+    },
+    {
+      "number": 6,
+      "title": "5. Final evidence check",
+      "body": "Check this summary: [paste]. Return a table of unresolved facts and needed evidence; mark verified only when evidence is included."
+    },
+    {
+      "number": 7,
+      "title": "Trust evidence, not polish",
+      "body": "Save this checklist for your next AI-assisted decision, and follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
