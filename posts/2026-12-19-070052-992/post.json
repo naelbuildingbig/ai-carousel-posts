@@ -1,0 +1,40 @@
+{
+  "caption": "AI can help you move faster, but a polished explanation is not proof. Which claim do you usually verify first? #PracticalAI #AIatWork #Research",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI research can be wrong",
+      "body": "Use these five prompts to check an AI research answer before you rely on its claims."
+    },
+    {
+      "number": 2,
+      "title": "1. Find claims to check",
+      "body": "Review this answer: [paste]. List factual claims that could affect my decision, with exact wording; omit opinions."
+    },
+    {
+      "number": 3,
+      "title": "2. Trace the evidence",
+      "body": "For each claim: [claim], identify the source needed to verify it. Do not invent URLs; return source type and search query."
+    },
+    {
+      "number": 4,
+      "title": "3. Test source support",
+      "body": "Compare claim [claim] with source [paste excerpt]. Quote supporting wording or say “not supported”; note date and context."
+    },
+    {
+      "number": 5,
+      "title": "4. Spot contradictions",
+      "body": "Check claim [claim] against these sources [paste]. Make a table: agrees, conflicts, or unclear; explain each briefly."
+    },
+    {
+      "number": 6,
+      "title": "5. Run a final audit",
+      "body": "Audit answer [paste] using only evidence [sources]. Return verified, unsupported, or uncertain claims, then list what I should check manually."
+    },
+    {
+      "number": 7,
+      "title": "Trust evidence, not tone",
+      "body": "Save this checklist for your next AI-assisted research task; follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
