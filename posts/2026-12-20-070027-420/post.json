@@ -1,0 +1,40 @@
+{
+  "caption": "AI can make a message smoother without making it more relevant. Add real context, then verify every claim before sending. Which email do you write most often? #PracticalAI #EmailWriting #AIatWork",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI emails sound generic",
+      "body": "Use these five prompts to turn a bland client email into a specific, clear message without inventing details."
+    },
+    {
+      "number": 2,
+      "title": "1. Spot generic lines",
+      "body": "Review this email: [draft]. List 3 generic lines and name the specific detail each needs. Do not rewrite."
+    },
+    {
+      "number": 3,
+      "title": "2. Add useful context",
+      "body": "Ask me 3 questions about [recipient], [goal], and [context] before rewriting this email. Wait for my answers."
+    },
+    {
+      "number": 4,
+      "title": "3. Rewrite with context",
+      "body": "Rewrite this email using my answers: [answers]. Keep the meaning, use plain language, and stay under 120 words."
+    },
+    {
+      "number": 5,
+      "title": "4. Catch risky claims",
+      "body": "Check this draft for invented details, vague claims, and pressure: [draft]. Quote each issue and suggest a safer edit."
+    },
+    {
+      "number": 6,
+      "title": "5. Final send check",
+      "body": "Compare this draft with [goal]. Return a send-ready version and a 3-item checklist; flag anything I must verify."
+    },
+    {
+      "number": 7,
+      "title": "Specific beats polished",
+      "body": "Save these prompts for your next client email. Follow @naelbuildingbig for practical AI that keeps your judgement in the loop."
+    }
+  ]
+}
