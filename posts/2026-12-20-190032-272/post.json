@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organise research, but it cannot make a weak source reliable. Keep the original links beside the summary so every claim can be checked. Which market claim would you verify first? #PracticalAI #MarketResearch #BetterDecisions",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI research can sound certain",
+      "body": "Before using a market summary, check its claims with these five prompts—not its confident tone."
+    },
+    {
+      "number": 2,
+      "title": "1. Extract the claims",
+      "body": "From [AI market summary], list each checkable claim in a table: claim, fact/opinion/forecast, and evidence needed. Do not verify yet."
+    },
+    {
+      "number": 3,
+      "title": "2. Check the sources",
+      "body": "Match [claims] to [source excerpts]. Output claim, exact supporting quote, source, and status; label unsupported claims, and never infer."
+    },
+    {
+      "number": 4,
+      "title": "3. Challenge the evidence",
+      "body": "For [claim] and [evidence], identify a weakness, one alternative explanation, and missing data. Separate evidence from speculation."
+    },
+    {
+      "number": 5,
+      "title": "4. Test the decision",
+      "body": "Given [findings] and [decision], table: supported conclusion, unsupported leap, and one low-cost test for the biggest uncertainty."
+    },
+    {
+      "number": 6,
+      "title": "5. Audit the final draft",
+      "body": "Revise [draft] using [sources]. Return supported claims, unresolved claims, and confidence reasons; remove unsupported details and invented citations."
+    },
+    {
+      "number": 7,
+      "title": "Trust evidence, not polish",
+      "body": "Save this as your market-research check. Follow @naelbuildingbig for practical AI prompts that keep your judgement in the loop."
+    }
+  ]
+}
