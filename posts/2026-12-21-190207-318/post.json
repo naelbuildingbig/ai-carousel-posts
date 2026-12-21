@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organize research, but a fluent summary is not evidence. These checks help you see what is supported before acting. Which claim would you verify first? #AIatWork #BusinessResearch #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Polished answers can be wrong",
+      "body": "AI research summaries can hide unsupported claims. Use these five prompts before making a decision."
+    },
+    {
+      "number": 2,
+      "title": "1. Extract the claims",
+      "body": "From AI summary [paste], extract testable claims. Return a table: claim, cited evidence, unverified point. Don't infer."
+    },
+    {
+      "number": 3,
+      "title": "2. Audit the sources",
+      "body": "For each claim in [paste], match only a source below: [sources]. Return claim, source, support status; write NONE if missing."
+    },
+    {
+      "number": 4,
+      "title": "3. Check the evidence",
+      "body": "Compare [claim] with [source]. Quote the supporting passage, then label supported, contradicted, or not established. Do not use outside knowledge."
+    },
+    {
+      "number": 5,
+      "title": "4. Find what’s missing",
+      "body": "Review [claims] against [sources]. Return missing context, contrary evidence, and decision-changing questions; cite sources or mark unknown."
+    },
+    {
+      "number": 6,
+      "title": "5. Write a safe brief",
+      "body": "Using [claims], write three sentences: supported finding, uncertainty, and next verification step. Add no new facts."
+    },
+    {
+      "number": 7,
+      "title": "Trust evidence, not polish",
+      "body": "Save this for your next AI-assisted research task, and follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
