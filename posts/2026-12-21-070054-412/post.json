@@ -1,0 +1,40 @@
+{
+  "caption": "AI can make an email sound polished while stripping out the details that make it useful. Add recipient context, real evidence, and a final voice check before sending. Which email do you write most often: follow-ups, pitches, or updates? #PracticalAI #AIatWork #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI emails sound generic",
+      "body": "Use these five prompts to turn a generic AI draft into an email that sounds specific, useful, and like you."
+    },
+    {
+      "number": 2,
+      "title": "1. Find generic lines",
+      "body": "Review this email to [recipient] about [goal]. Flag generic lines and explain what context each needs. Return a 3-row table."
+    },
+    {
+      "number": 3,
+      "title": "2. Add real context",
+      "body": "Rewrite this email using [specific detail]. Keep the request, remove clichés, stay under 120 words. Return only the draft."
+    },
+    {
+      "number": 4,
+      "title": "3. Fit the recipient",
+      "body": "Adapt this email for [recipient] who [context]. Keep one clear ask and a warm, direct tone. Return subject plus body."
+    },
+    {
+      "number": 5,
+      "title": "4. Check the claims",
+      "body": "Check this email against [facts or source]. Mark unsupported claims, preserve verified details, and list questions before sending."
+    },
+    {
+      "number": 6,
+      "title": "5. Match your voice",
+      "body": "Compare this draft with [my writing sample]. Flag tone mismatches, make three edits, and return a final version under 120 words."
+    },
+    {
+      "number": 7,
+      "title": "Specific beats polished",
+      "body": "Save these prompts for your next important email, and follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
