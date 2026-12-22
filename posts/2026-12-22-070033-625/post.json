@@ -1,0 +1,40 @@
+{
+  "caption": "AI can help you explore an idea, but a polished answer is not proof of demand. Pair its critique with real conversations and small tests. Which assumption would you test first? #PracticalAI #BusinessIdeas #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI praise isn't idea validation",
+      "body": "AI can make a weak idea sound convincing. Use these five prompts to test yours before investing time or money."
+    },
+    {
+      "number": 2,
+      "title": "1. Find the real customer",
+      "body": "Analyze [idea] for one specific customer, urgent problem, and current workaround. Return a three-row table; flag any assumptions."
+    },
+    {
+      "number": 3,
+      "title": "2. Expose assumptions",
+      "body": "List the five riskiest assumptions behind [idea]. Rank by impact and uncertainty, then suggest one cheap test for each."
+    },
+    {
+      "number": 4,
+      "title": "3. Check the evidence",
+      "body": "Assess these claims about [idea]: [claims]. Separate verified facts, unsupported claims, and questions; cite sources only if available."
+    },
+    {
+      "number": 5,
+      "title": "4. Stress-test the plan",
+      "body": "Act as a cautious buyer. Give three reasons [customer] might reject [idea], then name the strongest response to each."
+    },
+    {
+      "number": 6,
+      "title": "5. Choose the next test",
+      "body": "Using my test results [results], recommend proceed, revise, or stop. Give a one-sentence rationale and the next measurable test."
+    },
+    {
+      "number": 7,
+      "title": "Validate, don't vibe",
+      "body": "Save this for your next idea review. Follow @naelbuildingbig for practical AI prompts that sharpen decisions, not just presentations."
+    }
+  ]
+}
