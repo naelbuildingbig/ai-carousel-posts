@@ -1,0 +1,40 @@
+{
+  "caption": "A polished email can still miss the point if the reader, ask, or facts are vague. Start with the brief, then make the draft earn its place. Which email do you write most often? #PracticalAI #EmailWriting #AIatWork",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI emails sound generic",
+      "body": "Five prompts to tailor the reader, sharpen the ask, draft naturally, check the details, and cut filler."
+    },
+    {
+      "number": 2,
+      "title": "1. Diagnose the brief",
+      "body": "Diagnose this email brief for missing audience, goal, and context. Ask up to 3 questions before drafting: [brief]."
+    },
+    {
+      "number": 3,
+      "title": "2. Match the reader",
+      "body": "Given [reader profile] and [email goal], list 3 reader concerns to address. Mark anything you would need to verify."
+    },
+    {
+      "number": 4,
+      "title": "3. Draft the email",
+      "body": "Draft an email to [reader]: request [action] by [deadline], use [context], stay under 100 words, and state one next step."
+    },
+    {
+      "number": 5,
+      "title": "4. Check the details",
+      "body": "Check this draft against [facts]. Flag unsupported claims, unclear dates, and missing details; do not rewrite it: [draft]."
+    },
+    {
+      "number": 6,
+      "title": "5. Refine without filler",
+      "body": "Refine [draft] to sound natural and specific. Keep facts, cut filler, and return a subject line and email under [limit]."
+    },
+    {
+      "number": 7,
+      "title": "Context beats length",
+      "body": "Specific context beats longer prompts. Save these for your next email; follow @naelbuildingbig for practical AI."
+    }
+  ]
+}
