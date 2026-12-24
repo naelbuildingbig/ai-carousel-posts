@@ -1,0 +1,40 @@
+{
+  "caption": "A useful email starts with a reader, a goal, and facts the model can actually use. Keep the original source nearby when checking claims. Which email do you rewrite most often: follow-ups, introductions, or updates? #AIatWork #EmailWriting #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI emails sound generic",
+      "body": "If every draft could go to anyone, use these five prompts to make one work for this reader and goal."
+    },
+    {
+      "number": 2,
+      "title": "1. Spot the gaps",
+      "body": "Analyze [paste email] for vague wording and missing context. Reader: [role]. Goal: [goal]. Return 3 issues, ranked by impact."
+    },
+    {
+      "number": 3,
+      "title": "2. Add the right detail",
+      "body": "Rewrite [paste email] for [reader] to achieve [goal]. Keep supplied facts; stay under [word count] words."
+    },
+    {
+      "number": 4,
+      "title": "3. Clarify the ask",
+      "body": "Rewrite [paste email] for [reader]. Add one next step due [deadline]; preserve facts. Return a subject and email."
+    },
+    {
+      "number": 5,
+      "title": "4. Check every claim",
+      "body": "Check [paste email] against [source]. List unsupported claims and quote each phrase; do not fill gaps with guesses."
+    },
+    {
+      "number": 6,
+      "title": "5. Make the final edit",
+      "body": "Review [draft] against [reader], [goal], and [tone]. Flag mismatches, then return a final version with changes limited to those issues."
+    },
+    {
+      "number": 7,
+      "title": "Specific beats polished",
+      "body": "Save this for your next important email, and follow @naelbuildingbig for practical AI workflows you can use at work."
+    }
+  ]
+}
