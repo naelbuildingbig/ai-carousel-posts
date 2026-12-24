@@ -1,0 +1,40 @@
+{
+  "caption": "A useful plan starts with your limits, not a perfect-looking calendar. AI can sort options, but you still own the trade-offs. Which constraint trips up your week most: deadlines, meetings, or unclear tasks? #AItips #Productivity #Planning",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your list hides the priority",
+      "body": "When every task feels urgent, use these five prompts to find what matters and plan a realistic week."
+    },
+    {
+      "number": 2,
+      "title": "1. Find the bottleneck",
+      "body": "Review this task list: [tasks]. Group by deadline, impact, and dependency; flag missing details in a table."
+    },
+    {
+      "number": 3,
+      "title": "2. Rank by impact",
+      "body": "Rank these tasks: [tasks]. Score impact and urgency from 1–3; explain each score in one sentence."
+    },
+    {
+      "number": 4,
+      "title": "3. Build a realistic week",
+      "body": "Plan these priorities: [top tasks] and available hours: [hours]. Return a weekday schedule with one buffer block."
+    },
+    {
+      "number": 5,
+      "title": "4. Catch plan conflicts",
+      "body": "Check this plan: [schedule] against [deadlines and constraints]. Flag conflicts, assumptions, and anything that will not fit."
+    },
+    {
+      "number": 6,
+      "title": "5. Make a daily checklist",
+      "body": "Turn the checked plan: [revised schedule] into a daily checklist; keep tasks under [time limit] and mark the first action."
+    },
+    {
+      "number": 7,
+      "title": "Plan by constraints",
+      "body": "Save this for your next planning session; follow @naelbuildingbig for practical AI workflows that keep your judgement in the loop."
+    }
+  ]
+}
