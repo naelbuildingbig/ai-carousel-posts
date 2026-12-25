@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organize a decision, but it can’t turn assumptions into customer evidence. Use real conversations and test results to challenge its analysis. What idea are you evaluating? #PracticalAI #BusinessIdeas #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI praise won't prove demand",
+      "body": "Use five prompts to test demand, expose assumptions, run a cheap experiment, check evidence, and choose a next step."
+    },
+    {
+      "number": 2,
+      "title": "1. Expose weak assumptions",
+      "body": "Assess this business idea: [idea]. List 3 assumptions most likely to fail, ranked by impact; label each as unverified."
+    },
+    {
+      "number": 3,
+      "title": "2. Pinpoint the buyer",
+      "body": "For [idea], name one specific buyer, urgent problem, and current workaround. Return a table; flag any guess as unverified."
+    },
+    {
+      "number": 4,
+      "title": "3. Run a cheap test",
+      "body": "Design a 7-day test for [idea] using no more than $[budget]. Give steps, success metric, and stop rule."
+    },
+    {
+      "number": 5,
+      "title": "4. Separate facts from guesses",
+      "body": "Review [evidence] against [idea]. Separate observed facts from assumptions; give the strongest case against proceeding in 3 sentences."
+    },
+    {
+      "number": 6,
+      "title": "5. Make the call",
+      "body": "Using [test results], recommend proceed, revise, or stop. Cite evidence, name uncertainty, and set one next action in a table."
+    },
+    {
+      "number": 7,
+      "title": "Test before you build",
+      "body": "Save these prompts to pressure-test your next business idea; follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
