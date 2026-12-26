@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organize research, but it may blur sourced facts with plausible guesses. Treat every claim as something to verify, not something to repeat. Which claim would you check first? #AIatWork #BusinessResearch #PracticalAI",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Polished Isn't Proof",
+      "body": "AI market summaries can sound certain while blending fact and guesswork. Use these five prompts to check one before acting."
+    },
+    {
+      "number": 2,
+      "title": "1. Separate Claims",
+      "body": "Review this market summary: [paste]. List each factual claim, its source, and whether the source is provided or missing."
+    },
+    {
+      "number": 3,
+      "title": "2. Find Evidence",
+      "body": "For claims [paste], flag those needing evidence. Give a search query and source type for each; invent no citations."
+    },
+    {
+      "number": 4,
+      "title": "3. Test A Source",
+      "body": "Assess source [text] against claim [claim]. Return evidence, limitations, and verdict; don't infer beyond the supplied text."
+    },
+    {
+      "number": 5,
+      "title": "4. Spot Conflicts",
+      "body": "Compare sources [texts]. Table conflicts, dates, and unresolved points; quote the lines behind each finding."
+    },
+    {
+      "number": 6,
+      "title": "5. Label The Claims",
+      "body": "Claims [list]; sources [texts]. Label each supported, contradicted, or unverified, with one reason. Return a table."
+    },
+    {
+      "number": 7,
+      "title": "Keep Fact And Guess Apart",
+      "body": "Save this checklist for your next AI-assisted research task. Follow @naelbuildingbig for practical prompts that keep judgement with you."
+    }
+  ]
+}
