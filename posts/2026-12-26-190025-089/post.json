@@ -1,0 +1,40 @@
+{
+  "caption": "AI can polish a sentence without knowing what you mean or whether a claim is true. Give it context, then check the draft before sending. Which email do you rewrite most: sales, updates, or follow-ups? #AIatWork #WritingTips #Productivity",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI emails sound generic",
+      "body": "Use these five prompts to turn a bland draft into a clear email that sounds like you."
+    },
+    {
+      "number": 2,
+      "title": "1. Spot the weak spots",
+      "body": "Review this email for vague claims, filler, and missing context. Return the three biggest issues: [draft]"
+    },
+    {
+      "number": 3,
+      "title": "2. Rewrite for the reader",
+      "body": "Rewrite this email for [reader] to achieve [goal]. Keep the facts, use plain language, and stay under [word count]: [draft]"
+    },
+    {
+      "number": 4,
+      "title": "3. Add concrete details",
+      "body": "Add [specific detail] to this email naturally. Keep its original purpose and return only the revised draft: [draft]"
+    },
+    {
+      "number": 5,
+      "title": "4. Catch risky claims",
+      "body": "Check this email for unsupported claims, unclear asks, and tone mismatches. Flag each issue; don't invent fixes: [draft]"
+    },
+    {
+      "number": 6,
+      "title": "5. Final check",
+      "body": "Compare this email with [goal] and [reader]. Return a final draft plus any fact I must verify: [draft]"
+    },
+    {
+      "number": 7,
+      "title": "Keep the human edit",
+      "body": "Save this for your next important email; follow @naelbuildingbig for practical AI prompts that keep your judgement in the loop."
+    }
+  ]
+}
