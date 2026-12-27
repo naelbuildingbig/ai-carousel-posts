@@ -1,0 +1,40 @@
+{
+  "caption": "AI can structure a test, but it cannot create customer evidence. Start with the riskiest assumption, then let real responses shape your next step. What business idea are you testing? #AIatWork #Startups #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI won't validate your idea",
+      "body": "Asking AI if your idea is good invites polished guesses. These five prompts help test demand before you invest."
+    },
+    {
+      "number": 2,
+      "title": "1. Rank risky assumptions",
+      "body": "For [idea], list five purchase-critical assumptions. Rank by risk; name evidence that would disprove each."
+    },
+    {
+      "number": 3,
+      "title": "2. Pinpoint buyer pain",
+      "body": "For [idea], identify one likely buyer, their urgent problem, and current workaround. Return a testable profile in three lines."
+    },
+    {
+      "number": 4,
+      "title": "3. Design a cheap test",
+      "body": "For [buyer/problem], design a no-build test. Give three steps, one customer question, and a measurable pass/fail signal."
+    },
+    {
+      "number": 5,
+      "title": "4. Read the evidence",
+      "body": "Given [test results], separate observations from assumptions. Judge against [success signal]; list what remains uncertain in a three-column table."
+    },
+    {
+      "number": 6,
+      "title": "5. Choose the next move",
+      "body": "Using [evidence] and [threshold], choose continue, revise, or stop. Give rationale, key uncertainty, and cheapest next test in four lines."
+    },
+    {
+      "number": 7,
+      "title": "Test before you invest",
+      "body": "Save this sequence to pressure-test your next idea; follow @naelbuildingbig for practical AI prompts that improve decisions."
+    }
+  ]
+}
