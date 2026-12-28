@@ -1,0 +1,40 @@
+{
+  "caption": "A confident answer is not evidence of demand. These prompts help separate assumptions from signals you can actually test. Which part of an idea do you find hardest to validate? #AIatWork #Entrepreneurship #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "“Good idea?” gets weak answers",
+      "body": "Asking AI if your idea is good invites vague approval. Use these five prompts to pressure-test a business idea."
+    },
+    {
+      "number": 2,
+      "title": "1. Expose the assumption",
+      "body": "Assess [idea] for [customer]. List the core assumption, evidence needed, and one reason it may fail in a 3-row table."
+    },
+    {
+      "number": 3,
+      "title": "2. Make it testable",
+      "body": "Rewrite [idea] as a testable offer for [customer]. Give a one-sentence promise, buyer, and measurable outcome; avoid hype."
+    },
+    {
+      "number": 4,
+      "title": "3. Design a real test",
+      "body": "Design a low-cost test for [idea] within [budget/time]. Give steps, a success threshold, and a result that would disprove demand."
+    },
+    {
+      "number": 5,
+      "title": "4. Read the evidence",
+      "body": "Review [results]. In a table, separate facts from assumptions, rate demand evidence weak, mixed, or strong, and name gaps."
+    },
+    {
+      "number": 6,
+      "title": "5. Choose the next move",
+      "body": "Given [idea] and [evidence], recommend continue, change, or stop. State the deciding evidence and next smallest test in two sentences."
+    },
+    {
+      "number": 7,
+      "title": "Test, don't seek praise",
+      "body": "AI should test your idea, not praise it. Save these prompts, and follow @naelbuildingbig for practical AI at work."
+    }
+  ]
+}
