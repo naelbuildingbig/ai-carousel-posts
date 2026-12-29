@@ -1,0 +1,40 @@
+{
+  "caption": "AI can help structure a decision, but it cannot turn missing customer evidence into proof. Treat its output as questions to investigate, not a verdict. Which assumption would you test first? #AIatWork #BusinessIdeas #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI agreeing isn't validation",
+      "body": "If AI only echoes your pitch, you get confidence—not evidence. Use these five prompts to pressure-test a business idea."
+    },
+    {
+      "number": 2,
+      "title": "1. Expose assumptions",
+      "body": "For [idea], list 5 assumptions that must be true. Rank by risk and name evidence that would test each."
+    },
+    {
+      "number": 3,
+      "title": "2. Find buyer evidence",
+      "body": "For [idea] and [target customer], list 3 signs of an urgent problem. Separate observable evidence from guesses; label unknowns."
+    },
+    {
+      "number": 4,
+      "title": "3. Compare alternatives",
+      "body": "Compare [idea] with 3 ways [customer] solves this today. Make a table: option, cost, drawback, reason to switch."
+    },
+    {
+      "number": 5,
+      "title": "4. Test it cheaply",
+      "body": "Plan a 7-day test for [idea] within [budget]. Give 3 steps, a success threshold, and what failure suggests."
+    },
+    {
+      "number": 6,
+      "title": "5. Make the call",
+      "body": "Using [evidence], write a decision memo: proceed, revise, or stop. Cite evidence, mark unknowns, set one next check."
+    },
+    {
+      "number": 7,
+      "title": "Evidence beats agreement",
+      "body": "Save this for your next big decision; follow @naelbuildingbig for practical AI prompts that sharpen your work."
+    }
+  ]
+}
