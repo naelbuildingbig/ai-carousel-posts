@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organize evidence, but it can’t make a weak source trustworthy. Keep the original sources beside the answer while checking it. What do you verify first: dates, numbers, or claims? #AIatWork #Research #DecisionMaking",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Polished answers can be wrong",
+      "body": "Use these five prompts to check AI research before it shapes a decision."
+    },
+    {
+      "number": 2,
+      "title": "1. Find unsupported claims",
+      "body": "Break [answer] into factual claims. For each, quote included evidence or write none; do not infer support."
+    },
+    {
+      "number": 3,
+      "title": "2. Assess your sources",
+      "body": "Rank [sources] by relevance, authority, and date. Give one reason each; flag details you cannot verify."
+    },
+    {
+      "number": 4,
+      "title": "3. Check the evidence",
+      "body": "Check [claim] against [source excerpts]. Label it supported, contradicted, or unclear; quote the exact evidence."
+    },
+    {
+      "number": 5,
+      "title": "4. Compare conflicting sources",
+      "body": "Compare [source A] and [source B] on [claim]. Show agreements, conflicts, and unknowns in a three-column table."
+    },
+    {
+      "number": 6,
+      "title": "5. Test your conclusion",
+      "body": "Audit [conclusion] against [checked claims]. Flag unsupported leaps, then rewrite it in three cautious sentences."
+    },
+    {
+      "number": 7,
+      "title": "Keep evidence in view",
+      "body": "Save this for your next AI research check. Follow @naelbuildingbig for practical prompts that support better decisions."
+    }
+  ]
+}
