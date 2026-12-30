@@ -1,0 +1,40 @@
+{
+  "caption": "AI can make a clean email, but clean is not the same as relevant. Add real context, a clear ask, and a check for unsupported details before sending. Which email do you write most often: follow-up, intro, or update? #PracticalAI #EmailWriting #SmallBusiness",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Your AI emails sound generic",
+      "body": "If every client email sounds alike, use these five prompts to make each one specific, useful, and still yours."
+    },
+    {
+      "number": 2,
+      "title": "1. Find what's missing",
+      "body": "Review this email to [recipient]: [draft]. Name the 3 details it needs to sound specific. Do not rewrite it."
+    },
+    {
+      "number": 3,
+      "title": "2. Rewrite with real facts",
+      "body": "Rewrite this email for [recipient] about [goal]. Keep the meaning, use these facts only: [facts]. Return one natural draft."
+    },
+    {
+      "number": 4,
+      "title": "3. Make the ask clear",
+      "body": "Write an email to [recipient] asking for [action] by [date]. Use [context], sound [tone], and stay under [word limit]."
+    },
+    {
+      "number": 5,
+      "title": "4. Check for weak spots",
+      "body": "Check [draft] for vague claims, invented details, and unclear asks. Return a two-column table: issue and fix. Add no facts."
+    },
+    {
+      "number": 6,
+      "title": "5. Make the final pass",
+      "body": "Revise [draft] using [feedback]. Keep [key point], remove filler, and return one email under [word limit]."
+    },
+    {
+      "number": 7,
+      "title": "Specific beats polished",
+      "body": "Save these prompts for your next client email. Follow @naelbuildingbig for practical AI that keeps your judgement in the loop."
+    }
+  ]
+}
