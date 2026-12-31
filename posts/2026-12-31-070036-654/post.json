@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organize research, but a polished explanation is not proof. Keep source material beside the answer and make uncertainty visible before acting. Which step do you skip most: checking claims, comparing sources, or naming gaps? #AItips #DecisionMaking #SmallBusiness",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Confident AI research can be wrong",
+      "body": "Use these five prompts to separate useful findings from unsupported claims before they shape a business decision."
+    },
+    {
+      "number": 2,
+      "title": "1. Surface risky claims",
+      "body": "Review this AI research: [paste]. List each factual claim, its evidence, and what remains unverified. Use a table; never fill gaps."
+    },
+    {
+      "number": 3,
+      "title": "2. Check source support",
+      "body": "For each claim below, assess whether this source supports it: [claim + source]. Quote relevant passage or mark unsupported; don't infer."
+    },
+    {
+      "number": 4,
+      "title": "3. Compare evidence",
+      "body": "Compare these sources on [claim]: [paste]. Make a table of agreements, conflicts, and source limits; use only supplied text."
+    },
+    {
+      "number": 5,
+      "title": "4. Find decision gaps",
+      "body": "From this evidence: [paste], list the unanswered questions that could change the conclusion. Rank by impact; label each as unknown."
+    },
+    {
+      "number": 6,
+      "title": "5. Build a grounded brief",
+      "body": "Using only verified findings: [paste], write a 3-part brief: supported, uncertain, next check. Keep claims traceable to evidence."
+    },
+    {
+      "number": 7,
+      "title": "Trust evidence, not tone",
+      "body": "Save this before your next AI-assisted research brief; follow @naelbuildingbig for practical prompts that improve decisions."
+    }
+  ]
+}
