@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organize a research summary, but it cannot make unsupported claims trustworthy. Keep the original sources beside the summary so you can check what each claim actually says. Which claim would you verify first? #PracticalAI #AIDecisions #FounderTools",
+  "slides": [
+    {
+      "number": 1,
+      "title": "A polished answer can be wrong",
+      "body": "AI research can mix facts, guesses, and gaps. Use these five prompts before acting on its summary."
+    },
+    {
+      "number": 2,
+      "title": "1. Separate claims",
+      "body": "Review this research summary: [paste]. List each factual claim, its evidence, and any unsupported inference in a three-column table."
+    },
+    {
+      "number": 3,
+      "title": "2. Find missing context",
+      "body": "For these claims: [paste], list five missing-context questions that could change the conclusion. Do not guess answers."
+    },
+    {
+      "number": 4,
+      "title": "3. Find primary sources",
+      "body": "For each claim: [paste], suggest a primary source and evidence to verify it. Mark any source you cannot identify."
+    },
+    {
+      "number": 5,
+      "title": "4. Test the evidence",
+      "body": "Compare claim [paste] with source excerpt [paste]. Label supported, partly supported, or unsupported; quote the exact wording behind each label."
+    },
+    {
+      "number": 6,
+      "title": "5. Build a cautious brief",
+      "body": "Using verified claims: [paste], write three sentences separating fact from uncertainty, then name one decision needing human judgment."
+    },
+    {
+      "number": 7,
+      "title": "Verify before you repeat",
+      "body": "Save this five-step check before using AI research in a decision. Follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
