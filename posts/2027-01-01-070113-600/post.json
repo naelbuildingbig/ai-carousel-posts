@@ -1,0 +1,40 @@
+{
+  "caption": "AI can help organize research, but it may not have checked every claim. Use these prompts with sources you can inspect, especially when decisions have real consequences. Which claim do you usually verify first? #PracticalAI #AITips #BetterDecisions",
+  "slides": [
+    {
+      "number": 1,
+      "title": "AI answers can sound certain",
+      "body": "When research looks polished, weak evidence can hide underneath. Use these five prompts to check it before you act."
+    },
+    {
+      "number": 2,
+      "title": "1. Separate claims",
+      "body": "Audit this answer: [paste]. List each factual claim, label it supported, unsupported, or unclear, and quote its exact sentence."
+    },
+    {
+      "number": 3,
+      "title": "2. Trace the sources",
+      "body": "For each claim in [answer], make a two-column table: cited source and source still needed. Mark missing sources clearly."
+    },
+    {
+      "number": 4,
+      "title": "3. Rate source quality",
+      "body": "Assess [source] for author expertise, date, evidence, and conflicts. Rate reliability low, medium, or high; explain each rating."
+    },
+    {
+      "number": 5,
+      "title": "4. Check a key claim",
+      "body": "Compare [claim] with [source]. Quote supporting evidence, flag mismatches, and state what you cannot verify."
+    },
+    {
+      "number": 6,
+      "title": "5. Decide what’s safe",
+      "body": "Review [answer] for [decision]. Give one unresolved risk, one verification step, and a cautious conclusion; don't guess."
+    },
+    {
+      "number": 7,
+      "title": "Trust the trail, not tone",
+      "body": "Save this for the next research-heavy decision: confidence is a writing style, not evidence. Follow @naelbuildingbig for practical AI workflows."
+    }
+  ]
+}
