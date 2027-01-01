@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organize research, but plausible-sounding answers can still contain gaps. Treat every source as a lead until you verify it yourself. Which claim are you researching next? #PracticalAI #AIBusiness #Research",
+  "slides": [
+    {
+      "number": 1,
+      "title": "A confident answer isn’t proof",
+      "body": "When AI researches a market claim, confidence can hide gaps. Use these five prompts to test what the evidence supports."
+    },
+    {
+      "number": 2,
+      "title": "1. Split the claim",
+      "body": "Break [claim] into checkable statements. Return a table with each statement and evidence needed to verify it. Don't assess truth yet."
+    },
+    {
+      "number": 3,
+      "title": "2. Find source material",
+      "body": "Find primary sources for [claim]. Return links and relevant passages; label anything you cannot verify instead of guessing."
+    },
+    {
+      "number": 4,
+      "title": "3. Compare evidence",
+      "body": "Compare [claim] with [source excerpts]. Make a table: supported, contradicted, or not addressed. Quote only supplied text."
+    },
+    {
+      "number": 5,
+      "title": "4. Check the fit",
+      "body": "Assess [source] for date, geography, sample, and conflicts. Return four checks; say how each affects [claim]."
+    },
+    {
+      "number": 6,
+      "title": "5. Write a careful answer",
+      "body": "Write three sentences from [verified notes]: what’s supported, what’s uncertain, and the next check. Add no outside facts."
+    },
+    {
+      "number": 7,
+      "title": "Evidence beats confidence",
+      "body": "Save this workflow to check your next market claim; follow @naelbuildingbig for practical AI prompts."
+    }
+  ]
+}
