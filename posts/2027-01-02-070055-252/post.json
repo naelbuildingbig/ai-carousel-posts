@@ -1,0 +1,40 @@
+{
+  "caption": "AI can organize a research trail, but it can’t make weak evidence reliable. Separate claims from sources, and treat missing support as unresolved. Which claim do you usually verify first? #PracticalAI #AIBusiness #BetterDecisions",
+  "slides": [
+    {
+      "number": 1,
+      "title": "Polished Doesn't Mean True",
+      "body": "AI can make weak research sound certain. Use these five prompts to check claims before they shape a decision."
+    },
+    {
+      "number": 2,
+      "title": "1. Find Weak Claims",
+      "body": "Review this answer: [paste]. List each factual claim, label it checkable or opinion, and flag missing context. Use a table."
+    },
+    {
+      "number": 3,
+      "title": "2. Locate Primary Sources",
+      "body": "For these claims: [paste], suggest primary sources to check. Give source type and what it could confirm; don't invent citations."
+    },
+    {
+      "number": 4,
+      "title": "3. Compare Claim to Source",
+      "body": "Compare claim [paste] with source [paste]. Quote supporting or conflicting details, then mark supported, contradicted, or unresolved."
+    },
+    {
+      "number": 5,
+      "title": "4. Separate Fact from Inference",
+      "body": "Given verified findings [paste] and question [paste], write a 3-sentence answer separating facts, uncertainty, and inference."
+    },
+    {
+      "number": 6,
+      "title": "5. Audit Before Sharing",
+      "body": "Audit this draft [paste] against sources [paste]. Flag unsupported specifics and label each claim supported, contradicted, or unverified."
+    },
+    {
+      "number": 7,
+      "title": "Check Before You Trust",
+      "body": "Save this checklist for your next research task. Follow @naelbuildingbig for practical AI that supports your judgement."
+    }
+  ]
+}
